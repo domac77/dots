@@ -1,0 +1,5 @@
+#!/bin/sh
+
+alacritty --command llama-server -hf unsloth/gemma-4-12b-it-GGUF:Q4_K_M -ngl 50 -c 128000 --port 8080 &
+firefox http://127.0.0.1:8080
+wait

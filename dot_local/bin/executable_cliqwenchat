@@ -1,0 +1,3 @@
+#!/bin/sh
+
+alacritty --command llama-cli -m ~/GGUFs/qwen3.5-9b-q6_k.gguf --offline &
