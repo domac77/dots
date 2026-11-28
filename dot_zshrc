@@ -79,6 +79,9 @@ source $ZSH/oh-my-zsh.sh
 
 # User configuration
 
+bindkey -v
+bindkey "^R" history-incremental-search-backward
+
 # export MANPATH="/usr/local/man:$MANPATH"
 export EDITOR=nvim
 
@@ -107,8 +110,13 @@ export EDITOR=nvim
 # alias zshconfig="mate ~/.zshrc"
 # alias ohmyzsh="mate ~/.oh-my-zsh"
 
+alias lg=lazygit
 alias vim=nvim
 alias zh=zathura
+alias stum="mpv ~/Music/\"Fan Noise for Sleeping (75 Minutes) [472694931].mp3\""
+alias bd="bat -l diff"
+alias bj="bat -l json"
+alias bm="bat -l man"
 
 function y() {
   local tmp="$(mktemp -t "yazi-cwd.XXXXXX")" cwd

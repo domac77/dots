@@ -1,0 +1,6 @@
+font=ZedMonoNerdFont 10
+background-color=#1d2021FF
+text-color=#d4be98FF
+border-color=#d8a657FF
+border-radius=5
+default-timeout=10000
